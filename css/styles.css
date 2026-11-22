@@ -1,0 +1,102 @@
+/* ===== Everstay Apartments: Forest Night theme =====
+   Edit colours and fonts in :root. Layout code below should not need changes. */
+:root{
+  --bg:#12241f; --bg2:#1a322b; --line:#2d4a41; --sand:#efe4cc; --mist:#a6b9b0;
+  --amber:#e0a043; --terra:#c8643b; --ok:#58b57e; --wa:#25a559;
+  --display:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r:10px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:120px;color-scheme:dark}
+body{background:var(--bg);color:var(--sand);font:17px/1.6 var(--body);padding-bottom:96px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15}
+h1{font-size:clamp(2.3rem,10vw,4rem);letter-spacing:-.01em}
+h2{font-size:1.8rem;margin-bottom:.5rem}
+h3{font-size:1.25rem}
+p{max-width:62ch;color:#d9ceb6}
+a{color:var(--amber)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--amber);color:#111;padding:10px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:8px}
+.wrap{max-width:980px;margin:auto;padding:0 18px}
+.view{display:none;padding:26px 0 44px}.view.on{display:block}
+.view:focus{outline:none}
+
+/* Top bar */
+header{position:sticky;top:0;z-index:20;background:rgba(18,36,31,.96);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0)}
+.top{display:flex;align-items:center;justify-content:space-between;max-width:980px;margin:auto;padding:8px 18px}
+.brand{display:flex;gap:10px;align-items:center;color:var(--sand);text-decoration:none;font:700 1.25rem var(--display)}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;background:var(--wa);color:#fff;font-weight:700;text-decoration:none;font-size:.92rem}
+nav{display:flex;max-width:980px;margin:auto;padding:0 10px;overflow-x:auto}
+nav a{flex:1;text-align:center;color:var(--mist);text-decoration:none;padding:12px 10px;min-height:48px;border-bottom:3px solid transparent;white-space:nowrap}
+nav a.on{color:var(--sand);border-color:var(--amber);font-weight:700}
+
+/* Buttons, badges */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 24px;border:0;border-radius:var(--r);font:700 1rem var(--body);cursor:pointer;text-decoration:none;background:var(--amber);color:#1b1608}
+.btn.ghost{background:transparent;color:var(--sand);border:2px solid var(--line)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.block{width:100%}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:.85rem;font-weight:700;color:var(--sand);border:1px solid var(--terra);border-radius:99px;padding:3px 12px 3px 9px}
+.badge::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--terra)}
+.badge[data-s=soon]{border-color:var(--amber)}.badge[data-s=soon]::before{background:var(--amber)}
+.badge[data-s=now]{border-color:var(--ok)}.badge[data-s=now]::before{background:var(--ok)}
+
+/* Hero */
+.hero{display:grid;gap:24px;padding:24px 0}
+.hero .price{font:700 1.7rem var(--display);color:var(--amber);margin:12px 0}
+.facade{width:100%;height:auto;border-radius:var(--r);background:var(--bg2);border:1px solid var(--line)}
+.actions{display:grid;gap:10px;margin-top:16px}
+.rating{margin-top:14px;font-size:.95rem;color:var(--mist)}
+@media(min-width:760px){.hero{grid-template-columns:1.1fr .9fr;align-items:center}.actions{grid-template-columns:1fr 1fr}}
+
+/* Highlights */
+.facts{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:12px 0 30px}
+.facts div{padding:16px;border:1px solid var(--line);margin:-.5px;font-weight:600;font-size:.95rem}
+.facts small{display:block;color:var(--mist);font-weight:400;margin-top:2px}
+@media(min-width:760px){.facts{grid-template-columns:repeat(4,1fr)}}
+
+/* Lease-sheet rows */
+.sheet{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:18px 0;border-bottom:1px solid var(--line);align-items:center;color:inherit;text-decoration:none}
+.row .amt{font:700 1.35rem var(--display);color:var(--amber);text-align:right}
+.row .meta{grid-column:1/-1;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.unit{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:18px;display:grid;gap:14px}
+@media(min-width:820px){.unit{grid-template-columns:1fr 1fr}}
+.unit .amt{font:700 1.4rem var(--display);color:var(--amber);margin:4px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 16px}
+.chips li{border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:5px 13px;font-size:.92rem}
+.ph{aspect-ratio:16/9;border-radius:var(--r);border:1px dashed #4b6a5f;background:linear-gradient(135deg,#1f3a32,#16302a);display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;color:var(--mist);font-size:.9rem;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.note{border:1px solid var(--amber);border-radius:var(--r);padding:16px;margin-top:10px;background:rgba(224,160,67,.08)}
+.note strong{color:var(--amber)}
+
+/* Location */
+.addr{font-style:normal;color:#d9ceb6;margin:6px 0 4px}
+.routes{display:grid;gap:12px;margin:18px 0 22px}
+.routes div{border-left:4px solid var(--amber);padding:4px 0 4px 14px}
+@media(min-width:760px){.routes{grid-template-columns:repeat(3,1fr)}}
+.map{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}
+.map iframe{width:100%;height:100%;border:0}
+ul.list{list-style:none;padding:0;display:grid;gap:8px;margin:12px 0 26px}
+ul.list li{padding-left:28px;position:relative}
+ul.list li::before{content:"";position:absolute;left:3px;top:.5em;width:12px;height:7px;border-left:3px solid var(--ok);border-bottom:3px solid var(--ok);transform:rotate(-45deg)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 0;min-height:54px;font-weight:700;display:flex;align-items:center;justify-content:space-between;list-style:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--amber)}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:16px}
+
+/* Forms */
+.panel{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:22px}
+label{display:block;font-weight:700;margin:14px 0 6px}
+select,input{width:100%;min-height:54px;padding:10px 14px;font:inherit;border:2px solid var(--line);border-radius:var(--r);background:var(--bg);color:var(--sand)}
+.preview{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--wa);border-radius:var(--r);padding:14px;margin:14px 0;font-size:.95rem}
+.msg{display:none;margin-top:14px;padding:12px 14px;border-radius:var(--r);background:rgba(88,181,126,.15);border:1px solid var(--ok)}
+.msg.err{background:rgba(200,100,59,.15);border-color:var(--terra)}
+
+.fab{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0));z-index:30;min-height:58px;padding:0 22px;border-radius:99px;background:var(--wa);color:#fff;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:9px;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+.fab svg{width:24px;height:24px;fill:#fff}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mist);font-size:.9rem}
+@media(prefers-reduced-motion:no-preference){.hero .lit{animation:glow 4s ease-in-out infinite alternate}@keyframes glow{from{opacity:.55}to{opacity:1}}}
+@media print{header,.fab{display:none}.view{display:block!important}body{background:#fff;color:#000}p,.amt,.addr{color:#000}}
