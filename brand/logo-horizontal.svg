@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 44" role="img" aria-label="Everstay Apartments">
+  <rect x="2" y="2" width="40" height="40" rx="9" fill="#23443a"/>
+  <path d="M9 22 22 10l13 12" fill="none" stroke="#e0a043" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 21v13h16V21" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linejoin="round"/>
+  <rect x="20" y="27" width="4" height="7" fill="#e0a043"/>
+  <text x="54" y="26" font-family="'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif" font-size="24" font-weight="700" fill="#23443a">Everstay</text>
+  <text x="55" y="39" font-family="system-ui,'Segoe UI',Roboto,sans-serif" font-size="10.5" font-weight="500" letter-spacing="1" fill="#58655f">Apartments</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Everstay Apartments logo mark">
+  <rect width="40" height="40" rx="9" fill="#23443a"/>
+  <path d="M7 20 20 8l13 12" fill="none" stroke="#e0a043" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 19v13h16V19" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linejoin="round"/>
+  <rect x="18" y="25" width="4" height="7" fill="#e0a043"/>
+</svg>
