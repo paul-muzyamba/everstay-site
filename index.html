@@ -3,139 +3,230 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#12241f">
+<meta name="theme-color" content="#ffffff">
 <title>Everstay Apartments | 9 Miles, Lusaka</title>
-<meta name="description" content="Self-contained bedsitters and 2 and 3-roomed apartments in 9 Miles, off Great North Road, Lusaka. K1,200 to K4,000 a month. Join the priority waitlist.">
+<meta name="description" content="Self-contained bedsitters and 2 and 3-roomed apartments in 9 Miles, off Great North Road, Lusaka. K2,000 to K5,500 a month. Enquire about availability.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Everstay Apartments, 9 Miles, Lusaka">
-<meta property="og:description" content="Walled, lit apartments with 24/7 water, off Great North Road. Join the priority waitlist.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%2312241f'/%3E%3Cpath d='M6 20 20 8l14 12' fill='none' stroke='%23e0a043' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='11' y='19' width='18' height='14' fill='none' stroke='%23efe4cc' stroke-width='3'/%3E%3C/svg%3E">
+<meta property="og:description" content="Walled, lit apartments with 24/7 water, off Great North Road. Enquire about availability.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%2323443a'/%3E%3Cpath d='M6 20 20 8l14 12' fill='none' stroke='%23e0a043' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='11' y='19' width='18' height='14' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3C/svg%3E">
+<!-- Apply the saved theme before first paint, so there is no flash. Default is light. -->
+<script>
+try{document.documentElement.dataset.theme=localStorage.getItem("everstay-theme")||"light"}catch(e){document.documentElement.dataset.theme="light"}
+</script>
 <link rel="stylesheet" href="css/styles.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ApartmentComplex","name":"Everstay Apartments","telephone":"+260972917768","address":{"@type":"PostalAddress","streetAddress":"DMI St Eugine University, Chikumbi Road, Plot 12865, 9 Miles, off Great North Road","addressLocality":"Lusaka","postalCode":"10101","addressCountry":"ZM"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"24/7 water supply","value":true},{"@type":"LocationFeatureSpecification","name":"Perimeter wall fence","value":true},{"@type":"LocationFeatureSpecification","name":"On-site parking","value":true}]}
 </script>
 </head>
 <body>
+
+<!-- Icon sprite: used with <svg class="i"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.500-3.200 8-8 9-4.800-1-8-4.500-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 8v6l-3 7M12 14l3 7M7 11l5-3 5 3"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16l1.500-5h11L19 16M4 16h16v3H4zM7 19v1.500M17 19v1.500"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.700 5.600 6.100.9-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.9z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.500A8 8 0 0 1 9.500 4 8 8 0 1 0 20 14.500z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M5 19l1.500-1.500M17.500 6.500L19 5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1M16 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 5v1"/></symbol>
+</svg>
+
 <a class="skip" href="#main">Skip to content</a>
 <noscript><p style="padding:20px">Please turn on JavaScript, or call 097 2917768.</p></noscript>
 
 <header>
   <div class="top">
     <a class="brand" href="#home" aria-label="Everstay Apartments home">
-      <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="14" width="30" height="21" rx="2" fill="none" stroke="#efe4cc" stroke-width="3"/><path d="M3 16 20 4l17 12" fill="none" stroke="#e0a043" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="17" y="23" width="6" height="12" fill="#e0a043"/></svg>
-      Everstay
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" class="logo-bg"/><path d="M7 20 20 8l13 12" fill="none" stroke="#e0a043" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 19v13h16V19" fill="none" stroke="#fff" stroke-width="2.800" stroke-linejoin="round"/><rect x="18" y="25" width="4" height="7" fill="#e0a043"/></svg>
+      <span>Everstay <small>Apartments</small></span>
     </a>
-    <a class="pill" data-wa="question" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    <nav class="dnav" aria-label="Main"><a href="#home">Home</a><a href="#units">Units and pricing</a><a href="#location">Location</a><a href="#enquire">Enquire</a></nav>
+    <div class="tools">
+      <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+        <svg class="i moon"><use href="#i-moon"/></svg><svg class="i sun"><use href="#i-sun"/></svg>
+      </button>
+      <a class="pill" data-wa="question" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
   </div>
-  <nav aria-label="Main"><a href="#home">Home</a><a href="#units">Units</a><a href="#location">Location</a><a href="#waitlist">Waitlist</a></nav>
+  <nav class="mnav" aria-label="Main (mobile)"><a href="#home">Home</a><a href="#units">Units</a><a href="#location">Location</a><a href="#enquire">Enquire</a></nav>
 </header>
 
 <main id="main">
-<!-- HOME -->
-<section class="view" id="home"><div class="wrap">
-  <div class="hero">
+
+<!-- ============ HOME ============ -->
+<section class="view" id="home">
+  <div class="hero"><div class="wrap hero-in">
     <div>
       <span id="heroBadge"></span>
-      <h1 style="margin-top:14px">Rent somewhere you will want to stay.</h1>
+      <h1>A Serene Home Away from Home.</h1>
       <p class="price" id="priceRange"></p>
-      <p>Walled, well-lit apartments in 9 Miles with water that runs day and night. We are full today. Join the priority list and the owner messages you first.</p>
-      <div class="actions"><a class="btn wa" href="#waitlist">Join the priority waitlist</a><a class="btn ghost" href="#units">View units and prices</a></div>
-      <p class="rating" id="rating"></p>
+      <p class="lede">Walled, well-lit apartments in 9 Miles with water that runs day and night. Tell us what you need and we will get back to you with what is available.</p>
+      <div class="actions"><a class="btn" href="#enquire">Enquire about availability</a><a class="btn ghost" href="#units">View units and prices</a></div>
     </div>
     <div id="heroSlot">
       <svg class="facade" viewBox="0 0 400 300" role="img" aria-label="Drawing of Everstay Apartments behind its perimeter wall">
-        <circle cx="330" cy="50" r="18" fill="#efe4cc" opacity=".9"/>
-        <path d="M60 120 200 50l140 70" fill="none" stroke="#e0a043" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-        <rect x="75" y="120" width="250" height="120" fill="#1f3a32" stroke="#efe4cc" stroke-width="3"/>
-        <g fill="#2d4a41"><rect x="95" y="140" width="40" height="34"/><rect x="180" y="140" width="40" height="34"/><rect x="265" y="140" width="40" height="34"/><rect x="95" y="190" width="40" height="34"/><rect x="265" y="190" width="40" height="34"/></g>
-        <g class="lit" fill="#e0a043"><rect x="180" y="140" width="40" height="34"/><rect x="95" y="190" width="40" height="34"/></g>
-        <rect x="182" y="190" width="36" height="50" fill="#c8643b"/>
-        <rect x="20" y="236" width="360" height="40" fill="#16302a" stroke="#4b6a5f" stroke-width="2"/>
-        <g stroke="#4b6a5f" stroke-width="2"><path d="M60 236v40M100 236v40M140 236v40M180 236v40M220 236v40M260 236v40M300 236v40M340 236v40"/></g>
+        <rect class="sky" width="400" height="300" rx="14"/>
+        <circle class="sun" cx="335" cy="52" r="18"/>
+        <path class="roof" d="M60 120 200 50l140 70" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect class="wall" x="75" y="120" width="250" height="120" stroke-width="3"/>
+        <g class="win"><rect x="95" y="140" width="40" height="34"/><rect x="180" y="140" width="40" height="34"/><rect x="265" y="140" width="40" height="34"/><rect x="95" y="190" width="40" height="34"/><rect x="265" y="190" width="40" height="34"/></g>
+        <g class="lit"><rect x="180" y="140" width="40" height="34"/><rect x="95" y="190" width="40" height="34"/></g>
+        <rect class="door" x="182" y="190" width="36" height="50"/>
+        <rect class="fence" x="20" y="236" width="360" height="40" stroke-width="2"/>
+        <g class="post" stroke-width="2"><path d="M60 236v40M100 236v40M140 236v40M180 236v40M220 236v40M260 236v40M300 236v40M340 236v40"/></g>
       </svg>
+    </div>
+  </div></div>
+
+  <div class="trust"><div class="wrap trust-in">
+    <span><svg class="i"><use href="#i-phone"/></svg>Replies within 1 hour</span>
+    <span><svg class="i"><use href="#i-clock"/></svg>Viewings 15:00 to 17:00</span>
+  </div></div>
+
+  <div class="wrap">
+    <div class="stats" aria-label="At a glance">
+      <div><b>3</b><span>home layouts to choose from</span></div>
+      <div><b>24/7</b><span>reliable water</span></div>
+      <div><b>15</b><span>parking spaces</span></div>
+      <div><b>10 min</b><span>walk to Great North Road</span></div>
     </div>
   </div>
 
-  <div class="facts" aria-label="Highlights">
-    <div>24/7 water<small>Reliable supply</small></div>
-    <div>Wall fence and night dogs<small>Gate locked at 22:00</small></div>
-    <div>Solar gadget charging<small>At the main house</small></div>
-    <div>Walk to Great North Road<small>Passable in every season</small></div>
-  </div>
+  <section class="band"><div class="wrap">
+    <h2>Our homes</h2>
+    <p class="sub">Three layouts, all unfurnished, all with tiled floors and ceiling board.</p>
+    <div class="grid3" id="snap"></div>
+  </div></section>
 
-  <h2>Our homes</h2>
-  <div class="sheet" id="snap"></div>
-</div></section>
+  <section class="dark-band"><div class="wrap section">
+    <h2>Why people choose Everstay</h2>
+    <div class="grid4">
+      <div class="feat"><svg class="i"><use href="#i-drop"/></svg><h3>24/7 water</h3><p>A reliable supply, included in your rent.</p></div>
+      <div class="feat"><svg class="i"><use href="#i-shield"/></svg><h3>Secure compound</h3><p>A perimeter wall fence and good lighting. Security and dogs are included in your rent.</p></div>
+      <div class="feat"><svg class="i"><use href="#i-car"/></svg><h3>Parking</h3><p>Space for 15 cars inside the compound.</p></div>
+      <div class="feat"><svg class="i"><use href="#i-walk"/></svg><h3>Easy access</h3><p>About 10 minutes on foot to Great North Road. The gravel road is passable in every season.</p></div>
+    </div>
+  </div></section>
 
-<!-- UNITS -->
+  <section class="band"><div class="wrap">
+    <h2>How enquiring works</h2>
+    <ol class="steps">
+      <li><b>1</b><div><h3>Tell us what you need</h3><p>Choose a unit type and the month you want to move in.</p></div></li>
+      <li><b>2</b><div><h3>We reply</h3><p>Usually within 1 hour, with what is open and when.</p></div></li>
+      <li><b>3</b><div><h3>Come and view</h3><p>Viewings are between 15:00 and 17:00. Message first to book.</p></div></li>
+    </ol>
+    <a class="btn" href="#enquire" style="margin-top:20px">Enquire about availability</a>
+  </div></section>
+</section>
+
+<!-- ============ UNITS ============ -->
 <section class="view" id="units"><div class="wrap">
   <h2>Units and pricing</h2>
-  <p style="margin-bottom:20px">All unfurnished. Prices are per month.</p>
+  <p class="sub">All unfurnished. Prices are per month.</p>
   <div id="unitList"></div>
-  <div class="note"><strong>Upgrades planned</strong><p>Solar currently powers phone and small gadget charging at the main house. We plan to add solar to individual units and to install geysers. Neither is installed yet.</p></div>
+  <div class="terms" id="terms"></div>
+  <div class="note"><strong>Upgrades planned</strong><p>Geysers are planned for a future upgrade. They are not installed yet.</p></div>
 </div></section>
 
-<!-- LOCATION -->
+<!-- ============ LOCATION ============ -->
 <section class="view" id="location"><div class="wrap">
   <h2>Location and compound</h2>
-  <address class="addr">DMI St Eugine University, Chikumbi Road, Plot 12865,<br>9 Miles, off Great North Road, Lusaka 10101</address>
-  <div class="actions" style="margin-bottom:6px">
-    <a class="btn" id="dirBtn" href="#" target="_blank" rel="noopener">Get directions</a>
-    <a class="btn ghost" data-call href="#">Call the owner</a>
+  <div class="addrcard">
+    <svg class="i"><use href="#i-pin"/></svg>
+    <div>
+      <address>DMI St Eugine University, Chikumbi Road, Plot 12865,<br>9 Miles, off Great North Road, Lusaka 10101</address>
+      <div class="actions"><a class="btn" id="dirBtn" href="#" target="_blank" rel="noopener">Get directions</a><a class="btn ghost" data-call href="#">Call us</a></div>
+    </div>
   </div>
-  <div class="routes">
-    <div><h3>Walking</h3><p>Great North Road is within walking distance.</p></div>
-    <div><h3>Motorbike or cab</h3><p>The gravel road towards Chikumbi is passable in every season. Bikes and cabs manage it easily.</p></div>
-    <div><h3>Parking</h3><p>On-site parking space inside the compound.</p></div>
+  <div class="grid3 routes">
+    <div class="feat"><svg class="i"><use href="#i-walk"/></svg><h3>On foot</h3><p>Great North Road is about 10 minutes away.</p></div>
+    <div class="feat"><svg class="i"><use href="#i-pin"/></svg><h3>Motorbike or cab</h3><p>The gravel road towards Chikumbi is passable in every season. Bikes and cabs manage it easily.</p></div>
+    <div class="feat"><svg class="i"><use href="#i-car"/></svg><h3>Parking</h3><p>Space for 15 cars inside the compound.</p></div>
   </div>
   <div class="map" id="mapBox"><div class="ph" style="height:100%;aspect-ratio:auto">Google Maps embed goes here. Paste the link into EVERSTAY_CONFIG.googleMapsEmbedUrl</div></div>
-  <h2 style="margin-top:28px">Security and amenities</h2>
-  <ul class="list"><li>Enclosed perimeter wall fence</li><li>Gate locked at 22:00, guard dogs released at night</li><li>Well-lit compound at night</li><li>On-site parking space</li><li>24/7 reliable water supply</li><li>Solar charging for phones and small gadgets at the main house</li></ul>
-  <h2>Common questions</h2>
-  <details><summary>Is anything available now?</summary><p>No. Every unit is occupied. Join the waitlist and the owner will message you when one opens.</p></details>
-  <details><summary>Does it cost anything to join the waitlist?</summary><p>No. It is free, and people on the list hear first.</p></details>
-  <details><summary>Are the units furnished?</summary><p>No. They have tiled floors, ceiling board, bedroom shelves and a kitchen sink.</p></details>
-  <details><summary>What time is the gate locked?</summary><p>At 22:00. The dogs are released after that.</p></details>
-  <details><summary>Do units have their own solar or geyser?</summary><p>Not yet. Both are planned. Solar charging works now at the main house.</p></details>
+
+  <h2 class="gap">Security and amenities</h2>
+  <ul class="checks">
+    <li>Enclosed perimeter wall fence</li><li>Security and dogs included in the rent</li><li>Well-lit compound at night</li>
+    <li>Parking for 15 cars</li><li>24/7 reliable water supply</li><li>Own prepaid ZESCO meter in every unit</li>
+  </ul>
+
+  <h2 class="gap">House rules</h2>
+  <h3 style="margin-top:14px">Maximum people per unit</h3>
+  <div class="grid3" style="margin-top:12px">
+    <div class="feat"><svg class="i"><use href="#i-users"/></svg><h3>Bedsitter</h3><p>Up to 2 people</p></div>
+    <div class="feat"><svg class="i"><use href="#i-users"/></svg><h3>2-roomed apartment</h3><p>Up to 4 people</p></div>
+    <div class="feat"><svg class="i"><use href="#i-users"/></svg><h3>3-roomed apartment</h3><p>Up to 7 people</p></div>
+  </div>
+  <h3 style="margin-top:24px">Rules for all tenants</h3>
+  <ul class="checks plain">
+    <li>No pets</li><li>No use of the premises for unlawful purposes</li>
+    <li>No smoking inside the room or apartment</li><li>No loud music</li><li>No conduct that disturbs neighbours</li><li>No disorderly behaviour</li>
+  </ul>
+
+  <h2 class="gap">Common questions</h2>
+  <details><summary>How do I find out what is available?</summary><p>Availability changes. Send us a message or call, and we will tell you what is open and when.</p></details>
+  <details><summary>Does it cost anything to enquire?</summary><p>No. Enquiring is free, and you are under no obligation.</p></details>
+  <details><summary>Are the units furnished?</summary><p>No. They have tiled floors, ceiling board and a kitchen sink. The 2-roomed and 3-roomed apartments also have bedroom shelves.</p></details>
+  <details><summary>What do I pay to move in?</summary><p>One month rent plus one month deposit. Water, security and dogs, and yard cleaning are included. Electricity is separate, on your own prepaid ZESCO meter.</p></details>
+  <details><summary>When can I come and view?</summary><p>Viewings are between 15:00 and 17:00. Message us first and we will book you a time.</p></details>
+  <details><summary>Is there security?</summary><p>Yes. Security and dogs are included in your rent, and the compound has a perimeter wall fence.</p></details>
+  <details><summary>Is there a geyser?</summary><p>Not yet. Geysers are planned for a future upgrade.</p></details>
 </div></section>
 
-<!-- WAITLIST -->
-<section class="view" id="waitlist"><div class="wrap">
-  <h2>Join the priority waitlist</h2>
-  <p style="margin-bottom:18px">Quickest: send a WhatsApp message. We fill it in for you.</p>
-  <div class="panel">
-    <h3>1-tap WhatsApp waitlist</h3>
-    <label for="waUnit">Unit type</label><select id="waUnit"></select>
-    <label for="waMonth">Move-in month</label><select id="waMonth"></select>
-    <div class="preview" id="waPreview" aria-live="polite"></div>
-    <a class="btn wa block" id="waGo" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
-    <div class="msg err" id="waWarn" role="alert"></div>
-  </div>
-  <div class="panel">
-    <h3>Prefer a call back?</h3>
-    <form id="cb" novalidate>
-      <label for="cbName">Full name</label><input id="cbName" autocomplete="name" required>
-      <label for="cbPhone">Phone or WhatsApp number</label><input id="cbPhone" type="tel" inputmode="tel" autocomplete="tel" required>
-      <label for="cbUnit">Preferred unit type</label><select id="cbUnit"></select>
-      <label for="cbMonth">Expected move-in month</label><select id="cbMonth"></select>
-      <button class="btn block" style="margin-top:18px" type="submit">Request a call back</button>
-      <div class="msg" id="cbMsg" role="status"></div>
-    </form>
-    <p style="margin-top:14px">Or call <a data-call id="callLink" href="#"></a></p>
+<!-- ============ ENQUIRE ============ -->
+<section class="view" id="enquire"><div class="wrap">
+  <h2>Enquire about availability</h2>
+  <p class="sub">Quickest: send a WhatsApp message. We fill it in for you, and we usually reply within 1 hour.</p>
+  <div class="two">
+    <div class="panel">
+      <h3>1-tap WhatsApp enquiry</h3>
+      <label for="waUnit">Unit type</label><select id="waUnit"></select>
+      <label for="waMonth">Move-in month</label><select id="waMonth"></select>
+      <div class="preview" id="waPreview" aria-live="polite"></div>
+      <a class="btn wa block" id="waGo" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+      <div class="msg err" id="waWarn" role="alert"></div>
+    </div>
+    <div class="panel">
+      <h3>Prefer a call back?</h3>
+      <form id="cb" novalidate>
+        <label for="cbName">Full name</label><input id="cbName" autocomplete="name" required>
+        <label for="cbPhone">Phone or WhatsApp number</label><input id="cbPhone" type="tel" inputmode="tel" autocomplete="tel" required>
+        <label for="cbUnit">Preferred unit type</label><select id="cbUnit"></select>
+        <label for="cbMonth">Expected move-in month</label><select id="cbMonth"></select>
+        <button class="btn block" style="margin-top:18px" type="submit">Request a call back</button>
+        <div class="msg" id="cbMsg" role="status"></div>
+      </form>
+      <p class="small">Or call <a data-call id="callLink" href="#"></a>, or WhatsApp <a data-wa="question" data-wadisp href="#" target="_blank" rel="noopener"></a></p>
+    </div>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap">
-  <strong>Everstay Apartments</strong><br>
-  DMI St Eugine University, Chikumbi Road, Plot 12865, 9 Miles, off Great North Road, Lusaka 10101<br>
-  Call <a data-call id="footCall" href="#"></a><br>
-  Prices are monthly and may change. Photos are examples until real ones are added.
-</div></footer>
+<footer>
+  <div class="wrap foot">
+    <div><strong class="fb">Everstay Apartments</strong><p>A Serene Home Away from Home.</p></div>
+    <div><h3>Visit</h3><p>DMI St Eugine University, Chikumbi Road, Plot 12865, 9 Miles, off Great North Road, Lusaka 10101</p><p>Viewings 15:00 to 17:00</p></div>
+    <div><h3>Contact</h3><p>Call <a data-call id="footCall" href="#"></a></p><p>WhatsApp <a data-wa="question" data-wadisp href="#" target="_blank" rel="noopener"></a></p><p>Email <a data-email href="#"></a></p></div>
+    <div class="legal">
+      <p>&copy; <span id="yr">2026</span> Everstay Apartments. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
 
 <a class="fab" data-wa="question" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.200 14.200c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg>Chat</a>
 
 <script src="js/config.js"></script>
 <script src="js/app.js"></script>
+<script>var y=document.getElementById("yr");if(y)y.textContent=new Date().getFullYear();</script>
 </body>
 </html>
