@@ -2,39 +2,51 @@
    EVERSTAY_CONFIG: the only file you edit to go live.
    =================================================================== */
 const EVERSTAY_CONFIG = {
-  // WhatsApp number: digits only, international format (Zambia = 260...).
+  // WhatsApp number: digits only, international format (Zambia = 260...). No plus sign, spaces or zero.
   // While it equals placeholderNumber, WhatsApp buttons show a preview instead of opening WhatsApp.
-  whatsappNumber: "260970000000",
+  whatsappNumber: "260763300905",
   placeholderNumber: "260970000000",
+  whatsappDisplay: "+260763300905",   // shown on the site, matches the number above
 
-  // Phone shown for calls (from the Google listing). Confirm with the owner.
-  phoneDisplay: "097 2917768",
+  // Phone for calls (Google listing) and the email the owner wants shown.
+  phoneDisplay: "+260972917768",
   phoneTel: "+260972917768",
+  email: "mwibamwenda@gmail.com",
 
-  // Per unit price text. Edit freely. Keys must match UNITS below.
+  // Per unit price text. Keys must match UNITS below.
   unitPrices: {
-    bedsitter: "From K1,200/month",
-    twoRoom: "[K2,200 – K2,800/month]",   // placeholder: replace with the real price
-    threeRoom: "Up to K4,000/month"
+    bedsitter: "K2,000/month",
+    twoRoom: "K3,500/month",
+    threeRoom: "K5,500/month"
   },
 
-  // Status per unit: "occupied" | "soon" | "now"
-  unitStatuses: { bedsitter: "occupied", twoRoom: "occupied", threeRoom: "occupied" },
+  // Visitors must not see availability. Keep showAvailability false so no per-unit status appears.
+  // Set true later only if the owner wants live "Available Soon" / "Available Now" badges.
+  // Status values: "enquire" (neutral, default) | "soon" | "now"
+  showAvailability: false,
+  enquiryLabel: "Now taking enquiries",
+  unitStatuses: { bedsitter: "enquire", twoRoom: "enquire", threeRoom: "enquire" },
   statusLabels: {
-    occupied: "Occupied — Join Waitlist",
+    enquire: "Now taking enquiries",
     soon: "Available Soon",
     now: "Available Now"
   },
-  headlinePriceRange: "K1,200 – K4,000/mo",
+  headlinePriceRange: "K2,000 – K5,500/mo",
 
-  // Google rating line on the Home page. Set show:false to hide it.
-  googleRating: { show: true, score: "5.0", count: 2 },
+  // Terms shown on the Units page.
+  terms: {
+    upfront: "1 month rent + 1 month deposit",
+    included: ["Water", "Security and dogs", "Yard cleaning"],
+    electricity: "Each unit has its own prepaid ZESCO meter",
+    viewing: "15:00 to 17:00, message first to book"
+  },
 
-  // "Get directions" button. Replace with the exact listing link when the owner shares it.
-  directionsUrl: "https://www.google.com/maps/search/?api=1&query=Everstay+Apartments+9+Miles+Lusaka",
+  // "Get directions" button: the Google Maps share link.
+  directionsUrl: "https://maps.app.goo.gl/FfkXdFco8gQMXpTW7",
 
-  // Paste the src from Google Maps > Share > Embed a map. Empty keeps the placeholder box.
-  googleMapsEmbedUrl: "",
+  // Embedded map on the Location page: a pin at the Everstay coordinates (-15.289058, 28.284476).
+  // No Google embed code needed. A share link (maps.app.goo.gl) cannot go here, Google blocks it in a frame.
+  googleMapsEmbedUrl: "https://maps.google.com/maps?q=-15.289058,28.284476&z=17&output=embed",
 
   // Photo slots. Put an image path (e.g. "assets/img/hero.jpg") in src to replace a placeholder.
   mediaAssets: {
@@ -48,10 +60,10 @@ const EVERSTAY_CONFIG = {
 
 /* Unit content. Prices and statuses above are merged in automatically. */
 const UNITS = [
-  { key: "bedsitter", name: "Bedsitter", count: "",
-    features: ["Unfurnished", "Self-contained", "Tiled floor", "Ceiling board", "Bedroom shelves", "Kitchen sink"] },
-  { key: "twoRoom", name: "2-Roomed Apartment", count: "3 units",
-    features: ["Living room and 1 bedroom", "Toilet inside the unit", "Tiled interior", "Ceiling board", "Bedroom shelves", "Kitchen sink"] },
-  { key: "threeRoom", name: "3-Roomed Apartment", count: "2 units",
-    features: ["Living room and 2 bedrooms", "1 self-contained master room", "Plus a normal bathroom", "Tiled interior", "Ceiling board", "Bedroom shelves", "Kitchen sink"] }
+  { key: "bedsitter", name: "Bedsitter", count: "4 units", layout: "One room", bath: "Self-contained", max: "2 people",
+    features: ["Unfurnished", "Tiled floor", "Ceiling board", "Kitchen sink"] },
+  { key: "twoRoom", name: "2-Roomed Apartment", count: "3 units", layout: "Living room and 1 bedroom", bath: "Toilet inside the unit", max: "4 people",
+    features: ["Unfurnished", "Tiled interior", "Ceiling board", "Bedroom shelves", "Kitchen sink"] },
+  { key: "threeRoom", name: "3-Roomed Apartment", count: "2 units", layout: "Living room and 2 bedrooms", bath: "1 self-contained master room plus a normal bathroom", max: "7 people",
+    features: ["Unfurnished", "Tiled interior", "Ceiling board", "Bedroom shelves", "Kitchen sink"] }
 ];
