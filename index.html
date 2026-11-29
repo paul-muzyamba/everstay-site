@@ -134,12 +134,30 @@ try{document.documentElement.dataset.theme=localStorage.getItem("everstay-theme"
   <p class="sub">All unfurnished. Prices are per month.</p>
   <div id="unitList"></div>
   <div class="terms" id="terms"></div>
-  <div class="note"><strong>Upgrades planned</strong><p>Geysers are planned for a future upgrade. They are not installed yet.</p></div>
+
+  <h2 class="gap">Security and amenities</h2>
+  <ul class="checks">
+    <li>Enclosed perimeter wall fence</li><li>Security and dogs included in the rent</li><li>Well-lit compound at night</li>
+    <li>Parking for 15 cars</li><li>24/7 reliable water supply</li><li>Own prepaid ZESCO meter in every unit</li>
+  </ul>
+
+  <h2 class="gap">House rules</h2>
+  <p class="sub">Maximum people per unit is shown on each home above. These rules apply to all tenants.</p>
+  <ul class="checks plain">
+    <li>No pets</li><li>No use of the premises for unlawful purposes</li>
+    <li>No smoking inside the room or apartment</li><li>No loud music</li><li>No conduct that disturbs neighbours</li><li>No disorderly behaviour</li>
+  </ul>
+
+  <div class="note gap"><strong>Upgrades planned</strong><p>Geysers are planned for a future upgrade. They are not installed yet.</p></div>
+
+  <h2 class="gap">Questions about the units</h2>
+  <details><summary>Are the units furnished?</summary><p>No. They have tiled floors, ceiling board and a kitchen sink. The 2-roomed and 3-roomed apartments also have bedroom shelves.</p></details>
+  <details><summary>What do I pay to move in?</summary><p>One month rent plus one month deposit. Water, security and dogs, and yard cleaning are included. Electricity is separate, on your own prepaid ZESCO meter.</p></details>
 </div></section>
 
 <!-- ============ LOCATION ============ -->
 <section class="view" id="location"><div class="wrap">
-  <h2>Location and compound</h2>
+  <h2>Location</h2>
   <div class="addrcard">
     <svg class="i"><use href="#i-pin"/></svg>
     <div>
@@ -149,38 +167,10 @@ try{document.documentElement.dataset.theme=localStorage.getItem("everstay-theme"
   </div>
   <div class="grid3 routes">
     <div class="feat"><svg class="i"><use href="#i-walk"/></svg><h3>On foot</h3><p>Great North Road is about 10 minutes away.</p></div>
-    <div class="feat"><svg class="i"><use href="#i-pin"/></svg><h3>Motorbike or cab</h3><p>The gravel road towards Chikumbi is passable in every season. Bikes and cabs manage it easily.</p></div>
+    <div class="feat"><svg class="i"><use href="#i-pin"/></svg><h3>By cab</h3><p>The gravel road towards Chikumbi is passable in every season. Cabs manage it easily.</p></div>
     <div class="feat"><svg class="i"><use href="#i-car"/></svg><h3>Parking</h3><p>Space for 15 cars inside the compound.</p></div>
   </div>
   <div class="map" id="mapBox"><div class="ph" style="height:100%;aspect-ratio:auto">Google Maps embed goes here. Paste the link into EVERSTAY_CONFIG.googleMapsEmbedUrl</div></div>
-
-  <h2 class="gap">Security and amenities</h2>
-  <ul class="checks">
-    <li>Enclosed perimeter wall fence</li><li>Security and dogs included in the rent</li><li>Well-lit compound at night</li>
-    <li>Parking for 15 cars</li><li>24/7 reliable water supply</li><li>Own prepaid ZESCO meter in every unit</li>
-  </ul>
-
-  <h2 class="gap">House rules</h2>
-  <h3 style="margin-top:14px">Maximum people per unit</h3>
-  <div class="grid3" style="margin-top:12px">
-    <div class="feat"><svg class="i"><use href="#i-users"/></svg><h3>Bedsitter</h3><p>Up to 2 people</p></div>
-    <div class="feat"><svg class="i"><use href="#i-users"/></svg><h3>2-roomed apartment</h3><p>Up to 4 people</p></div>
-    <div class="feat"><svg class="i"><use href="#i-users"/></svg><h3>3-roomed apartment</h3><p>Up to 7 people</p></div>
-  </div>
-  <h3 style="margin-top:24px">Rules for all tenants</h3>
-  <ul class="checks plain">
-    <li>No pets</li><li>No use of the premises for unlawful purposes</li>
-    <li>No smoking inside the room or apartment</li><li>No loud music</li><li>No conduct that disturbs neighbours</li><li>No disorderly behaviour</li>
-  </ul>
-
-  <h2 class="gap">Common questions</h2>
-  <details><summary>How do I find out what is available?</summary><p>Availability changes. Send us a message or call, and we will tell you what is open and when.</p></details>
-  <details><summary>Does it cost anything to enquire?</summary><p>No. Enquiring is free, and you are under no obligation.</p></details>
-  <details><summary>Are the units furnished?</summary><p>No. They have tiled floors, ceiling board and a kitchen sink. The 2-roomed and 3-roomed apartments also have bedroom shelves.</p></details>
-  <details><summary>What do I pay to move in?</summary><p>One month rent plus one month deposit. Water, security and dogs, and yard cleaning are included. Electricity is separate, on your own prepaid ZESCO meter.</p></details>
-  <details><summary>When can I come and view?</summary><p>Viewings are between 15:00 and 17:00. Message us first and we will book you a time.</p></details>
-  <details><summary>Is there security?</summary><p>Yes. Security and dogs are included in your rent, and the compound has a perimeter wall fence.</p></details>
-  <details><summary>Is there a geyser?</summary><p>Not yet. Geysers are planned for a future upgrade.</p></details>
 </div></section>
 
 <!-- ============ ENQUIRE ============ -->
@@ -209,6 +199,11 @@ try{document.documentElement.dataset.theme=localStorage.getItem("everstay-theme"
       <p class="small">Or call <a data-call id="callLink" href="#"></a>, or WhatsApp <a data-wa="question" data-wadisp href="#" target="_blank" rel="noopener"></a></p>
     </div>
   </div>
+
+  <h2 class="gap">Common questions</h2>
+  <details><summary>How do I find out what is available?</summary><p>Availability changes. Send us a message or call, and we will tell you what is open and when.</p></details>
+  <details><summary>Does it cost anything to enquire?</summary><p>No. Enquiring is free, and you are under no obligation.</p></details>
+  <details><summary>When can I come and view?</summary><p>Viewings are between 15:00 and 17:00. Message us first and we will book you a time.</p></details>
 </div></section>
 </main>
 
