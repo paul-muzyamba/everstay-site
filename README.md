@@ -30,6 +30,17 @@ CHANGELOG.md        What changed and when
 
 The site is a single page with four views switched by the URL hash: `#home`, `#units`, `#location`, `#enquire`.
 
+What lives on each view:
+
+| View | Contents |
+|---|---|
+| Home | Hero, trust bar, at-a-glance strip, "Our homes", "Why people choose Everstay", "How enquiring works" |
+| Units and pricing | Unit cards (with maximum people), terms panel, security and amenities, house rules, "Upgrades planned" note, questions about the units (furnished, move-in cost) |
+| Location | Address, directions and call buttons, routes (on foot, by cab, parking), map |
+| Enquire | WhatsApp builder, call-back form, common questions about enquiring (availability, cost, viewings) |
+
+Rule of thumb: *where is it and how do I get there* goes on Location. *What am I renting and what are the terms* goes on Units and pricing. *How do I ask* goes on Enquire.
+
 ## Run it locally
 Open `index.html` in a browser, or serve the folder:
 
@@ -70,6 +81,8 @@ These are recorded in full in `brand/BRAND-KIT.md`. The short version:
 - **Speak as "we" and "us".** Never say "the owner" in visible text.
 - **Security wording:** "Security and dogs" are included in the rent. Do not state a gate-locking time or "dogs released".
 - **Bedsitters have no bedroom shelves.** The 2-roomed and 3-roomed apartments do.
+- **Transport:** the access road is described for cabs only. Do not mention motorbikes or bikes.
+- **Maximum people per unit** is shown once, on each unit card. Do not repeat it elsewhere.
 - **Do not show the total number of homes** or per-type unit counts.
 - **No ratings or review counts** on the site.
 - **Footer** carries only: "© [year] Everstay Apartments. All rights reserved." The year updates itself.

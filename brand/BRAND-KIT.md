@@ -1,6 +1,6 @@
 # Everstay Apartments: Brand Kit
 
-Version 1.3, November 2026. This file is the written record. The visual version is `brand-kit.html` (open in a browser).
+Version 1.4, November 2026. This file is the written record. The visual version is `brand-kit.html` (open in a browser).
 
 ## 1. Identity
 - **Name:** Everstay Apartments (always "Everstay Apartments" in full on first use, "Everstay" afterwards)
@@ -35,7 +35,7 @@ Version 1.3, November 2026. This file is the written record. The visual version 
 | Line | `#E6DEC9` | 230, 222, 201 | Borders and dividers |
 | WhatsApp Green | `#1D8F4D` | 29, 143, 77 | WhatsApp buttons only |
 
-**Dark theme ("Forest Night"):** page `#12241F`, panel `#172D27`, card `#1A322B`, line `#2D4A41`, text `#EFE4CC`, secondary text `#A6B9B0`, accent amber `#E0A043` (buttons use dark text on amber).
+**Dark theme ("Forest Night"):** page `#0F1D19`, band `#152720`, raised card `#1C322B`, inset well `#112119`, line `#31503F`, text `#F1E8D3`, secondary text `#AEBFB7`, accent amber `#E0A043` (buttons use dark text on amber). Cards sit lighter than the page, and boxes inside cards sit darker, so layers stay distinct.
 
 **Black is a blend, not a base.** Forest green stays the brand colour. Black appears only as the dark end of green-to-black gradients (trust bar, footer, "Why people choose Everstay" band) and never replaces green on buttons, logo or menu.
 
@@ -47,7 +47,7 @@ Version 1.3, November 2026. This file is the written record. The visual version 
 - **Display (headings, prices, logo name):** Palatino Linotype, Book Antiqua, Palatino, Georgia, serif. Bold, tight line height.
 - **Body and interface:** the system sans stack (system-ui, Segoe UI, Roboto). No web fonts, so pages load fast on mobile data.
 - **Sizes:** body 17 px, H2 about 1.8 to 2.3 rem, H1 up to 4 rem. Keep line length near 64 characters.
-- **Case:** sentence case everywhere. No all-caps headings.
+- **Case:** sentence case everywhere. No all-caps headings. (Only the tiny field labels on unit cards, such as Layout and Maximum, are uppercase.)
 
 ## 5. Interface rules
 - **Tap targets:** at least 44 px, buttons 54 px tall.
@@ -66,6 +66,14 @@ Version 1.3, November 2026. This file is the written record. The visual version 
 - Prices are written like K2,000/month. Ranges use an en dash: K2,000 – K5,500/mo.
 - **No ratings or review counts** on the site. **Never show the total number of homes** or unit counts per type.
 - Viewings are 15:00 to 17:00, message first to book.
+- **Transport:** describe the access road for cabs only. Never mention motorbikes or bikes.
+- **Maximum people per unit** is shown once, on each unit card, and not repeated elsewhere.
+
+## 6a. Where content lives
+- **Home:** first impression, highlights, how enquiring works.
+- **Units and pricing:** unit cards, move-in terms, security and amenities, house rules, planned upgrades, questions about the units.
+- **Location:** address, directions, routes, map only.
+- **Enquire:** WhatsApp and call-back forms, questions about enquiring.
 
 ## 7. Business facts (for consistency)
 - **Address:** DMI St Eugine University, Chikumbi Road, Plot 12865, 9 Miles, off Great North Road, Lusaka 10101
@@ -86,3 +94,4 @@ Version 1.3, November 2026. This file is the written record. The visual version 
 - 1.1, November 2026: black reduced to a gradient accent. Forest green restored as the primary brand colour across the logo files, favicon, buttons, menu and dark theme.
 - 1.2, November 2026: security wording aligned to the questionnaire ("Security and dogs", no gate time). Bedsitter shelves removed.
 - 1.3, November 2026: footer reduced to the copyright line only. No total or per-type unit counts shown. Google rating removed from the site. House rules restructured (maximum people per unit shown as its own block).
+- 1.4, November 2026: dark theme tokens refined for depth. Security and amenities and house rules moved to Units and pricing; FAQ split between Units and Enquire. The maximum-people block removed (shown on unit cards). Motorbike wording removed, cabs only.

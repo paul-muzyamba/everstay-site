@@ -4,14 +4,23 @@ All notable changes to the Everstay Apartments site. Newest first. Dates are 202
 
 ## [Unreleased]: November 2026
 
+### Page restructure and polish
+- Moved "Security and amenities" and "House rules" from the Location page to the Units and pricing page, since they describe what is being rented and its terms.
+- Split the FAQ. "Are the units furnished?" and "What do I pay to move in?" now sit on Units under "Questions about the units". "How do I find out what is available?", "Does it cost anything to enquire?" and "When can I come and view?" now sit on Enquire under "Common questions".
+- Removed the "Maximum people per unit" card row. The figures (2, 4, 7) are already on each unit card.
+- Removed the FAQ entries "Is there security?" and "Is there a geyser?", which repeated the amenities list and the "Upgrades planned" note.
+- Location page heading changed from "Location and compound" to "Location". It now holds only the address, routes and map.
+- Removed the motorbike mention. The "Motorbike or cab" route card is now "By cab".
+- Stylesheet cleanup: stronger surface separation and a tuned house drawing and map in dark mode, a single-card stats strip without doubled borders, FAQ items as cards, inset spec boxes and form fields, clearer hover and focus states.
+
 ### Added
 - Four-view site (Home, Units, Location, Enquire) with sticky header, floating WhatsApp button and a full footer.
 - Light theme (white page with sand bands) as the default, plus a dark "Forest Night" theme. The sun/moon button switches and the choice is remembered, applied before first paint so there is no flash.
 - Forest green primary brand colour with black blended in as a gradient accent (trust bar, footer, "Why people choose Everstay" band).
 - Home page: hero with price range and "Now taking enquiries" badge, trust bar, at-a-glance strip, "Our homes" cards, "Why people choose Everstay" band and a 3-step "How enquiring works" section.
 - Units page: layout, bathroom setup and maximum people for each unit type, plus a terms panel (move-in cost, what rent includes, electricity, viewings).
-- Location page: address card, directions and call buttons, embedded map, security and amenities checklist, house rules and FAQ.
-- House rules restructured into two parts: a "Maximum people per unit" card row (bedsitter 2, 2-roomed 4, 3-roomed 7) and a "Rules for all tenants" checklist.
+- Location page: address card, directions and call buttons, routes, embedded map. (Security and amenities, house rules and FAQ later moved to Units and Enquire; see above.)
+- House rules: a "Rules for all tenants" checklist (the maximum-people card row was later removed as a duplicate).
 - Enquire page: 1-tap WhatsApp enquiry builder and a call-back form, side by side on desktop.
 - Embedded map using the property's coordinates (-15.289058, 28.284476), and "Get directions" using the shared Google Maps link.
 - Footer copyright line: "© [year] Everstay Apartments. All rights reserved." The year updates itself.
