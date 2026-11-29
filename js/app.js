@@ -23,7 +23,7 @@
     root.dataset.theme = t;
     themeBtn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
     themeBtn.setAttribute("aria-pressed", String(t === "dark"));
-    $("meta[name=theme-color]").setAttribute("content", t === "dark" ? "#12241f" : "#ffffff");
+    $("meta[name=theme-color]").setAttribute("content", t === "dark" ? "#0f1d19" : "#ffffff");
     if (save) { try { localStorage.setItem("everstay-theme", t); } catch (e) {} }
   }
   themeBtn.addEventListener("click", () => setTheme(root.dataset.theme === "dark" ? "light" : "dark", true));
